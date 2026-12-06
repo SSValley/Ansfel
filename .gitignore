@@ -1,0 +1,32 @@
+# Local build and scratch output
+/target/
+/work/
+/outputs/
+*.app/
+*.dmg
+*.pkg
+
+# macOS metadata and local editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local configuration and signing material
+.env
+.env.*
+!.env.example
+/signing/
+/.signing/
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+
+# Runtime diagnostics
+*.log
+*.crash
+*.ips
